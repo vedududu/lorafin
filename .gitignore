@@ -1,0 +1,19 @@
+# Secrets: never upload
+.env
+kaggle.json
+
+# Unpacked databases (ledgermind.db is about 108 MB, over GitHub's 100 MB limit).
+# The compressed data/ledgermind.db.xz is NOT matched, so it can be committed.
+*.db
+*.db-journal
+
+# Virtual environment (rebuilt from requirements.txt)
+.venv/
+
+# Python's automatic cache files
+__pycache__/
+*.pyc
+
+# Big model files (F4, F6): stored outside git
+*.gguf
+*.safetensors
