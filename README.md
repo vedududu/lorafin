@@ -1,6 +1,6 @@
 # lorafin
 
-> **Status: in progress.** Setting up (phase F0). No results yet.
+> **Status: in progress.** Done
 
 Can a small open model, fine-tuned with LoRA, turn plain-English banking questions into correct SQL? And how close does it get to a 120B model?
 
