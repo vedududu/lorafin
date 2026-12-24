@@ -1,7 +1,6 @@
 # lorafin
 
-> **Status: in progress.** Done
-
+> **Status: in progress.** Setup (F0) done. Next: writing the exam (F1). No results yet.
 Can a small open model, fine-tuned with LoRA, turn plain-English banking questions into correct SQL? And how close does it get to a 120B model?
 
 lorafin fine-tunes **Qwen2.5-Coder-1.5B-Instruct** with LoRA and compares it on a frozen exam with the untouched 1.5B model and with **openai/gpt-oss-120b**, the model my earlier project [LedgerMind](https://github.com/vedududu/LedgerMind) uses.
